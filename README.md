@@ -1,5 +1,10 @@
 # rebeca-hexagonal-nest-template
 
+> [!WARNING]
+> **This template is no longer maintained. Use [Xantar](https://github.com/rebecamendez/xantar) instead.**
+>
+> It stays deliberately simple: hexagonal architecture only, for small services. Xantar is the maintained template, prepared to scale and AI-native from day one.
+
 A template for building scalable applications with NestJS and hexagonal architecture. It is a modular monolith with clear layers, shared API contracts, and a testing strategy that keeps each layer honest.
 
 > This is a template repository. It evolved from a personal project and is meant to be a starting point for your own products.
